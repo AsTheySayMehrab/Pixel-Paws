@@ -1,0 +1,24 @@
+{
+  "name": "pixel-paws",
+  "version": "1.0.0",
+  "description": "A tiny pixel cat who lives on your desktop.",
+  "author": "Mehrab Mahmoudifar (@astheysaymehrab)",
+  "main": "src/main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron .",
+    "dist": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^34.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.pixelpaws.desktop",
+    "productName": "Pixel Paws",
+    "files": ["src/**/*", "package.json"],
+    "win": { "target": "nsis" },
+    "mac": { "target": "dmg" },
+    "linux": { "target": "AppImage" }
+  }
+}

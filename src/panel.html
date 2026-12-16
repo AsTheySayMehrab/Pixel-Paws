@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pixel Paws control panel</title>
+  <link rel="stylesheet" href="./panel.css" />
+</head>
+<body>
+  <main class="panel">
+    <header class="topbar">
+      <div class="logo">✳</div>
+      <div class="brand"><strong>pixel paws</strong><span>MISO'S LITTLE WORLD</span></div>
+      <button id="close" class="close" aria-label="Hide control panel">×</button>
+    </header>
+
+    <section class="hello">
+      <div class="cat-face" aria-hidden="true">🐈</div>
+      <div class="hello-copy"><span class="eyebrow">RIGHT NOW</span><strong id="activity">Resting in a sunbeam</strong><span class="sub">Miso is here, doing her thing.</span></div>
+      <span class="live"><i></i> HERE</span>
+    </section>
+
+    <section class="quick-actions" aria-label="Quick actions">
+      <button data-action="pet"><span>♡</span> Scritch</button>
+      <button data-action="toy"><span>↗</span> Toss toy</button>
+      <button data-action="food"><span>✦</span> Toss treat</button>
+    </section>
+
+    <section class="section">
+      <div class="section-title"><span>HER PACE</span><span class="section-note">Changes save automatically</span></div>
+      <label class="range-row" for="speed">
+        <span class="range-meta"><b>Walking speed</b><output id="speed-value">330 px/s</output></span>
+        <input id="speed" type="range" min="120" max="700" step="10" />
+        <span class="range-ends"><span>slow stroll</span><span>zoomies</span></span>
+      </label>
+      <label class="range-row" for="frequency">
+        <span class="range-meta"><b>Roam frequency</b><output id="frequency-value">every 18 sec</output></span>
+        <input id="frequency" type="range" min="5" max="60" step="1" />
+        <span class="range-ends"><span>busy paws</span><span>long naps</span></span>
+      </label>
+      <label class="range-row" for="mischief">
+        <span class="range-meta"><b>Mischief &amp; antics</b><output id="mischief-value">48%</output></span>
+        <input id="mischief" type="range" min="0" max="100" step="1" />
+        <span class="range-ends"><span>very chill</span><span>tiny chaos</span></span>
+      </label>
+      <label class="select-row" for="roam-area"><span><b>Favorite patrol route</b><small>Where she likes to wander</small></span>
+        <select id="roam-area"><option value="edges">Screen edges</option><option value="icons">Desktop icon lane</option><option value="everywhere">Anywhere on screen</option></select>
+      </label>
+    </section>
+
+    <section class="section habits">
+      <div class="section-title"><span>HER HABITS</span><span class="section-note">You can change these anytime</span></div>
+      <label class="toggle-row"><span><b>Wander around</b><small>Little strolls across your desktop</small></span><input id="roam-enabled" type="checkbox" /><i></i></label>
+      <label class="toggle-row"><span><b>Play with the cursor</b><small>Follow along without moving it</small></span><input id="cursor-play" type="checkbox" /><i></i></label>
+      <label class="toggle-row"><span><b>Surprise me</b><small>Random stretches, grooming &amp; catnaps</small></span><input id="idle-animations" type="checkbox" /><i></i></label>
+      <label class="toggle-row"><span><b>Thought bubbles</b><small>Let her tell you what she thinks</small></span><input id="thought-bubbles" type="checkbox" /><i></i></label>
+      <label class="toggle-row"><span><b>Float above other windows</b><small>Keep Miso visible while you work</small></span><input id="always-on-top" type="checkbox" /><i></i></label>
+      <label class="toggle-row"><span><b>Start when I sign in</b><small>Welcome Miso when your computer starts</small><input id="launch-at-login" type="checkbox" /><i></i></label>
+    </section>
+
+    <footer><span><i class="save-dot"></i> YOUR SETTINGS SAVE ON THIS DEVICE</span><button id="reset">Reset to defaults</button></footer>
+  </main>
+  <script src="./panel.js"></script>
+</body>
+</html>
